@@ -1,0 +1,12 @@
+[project]
+name = "desk-paper"
+version = "0.1.0"
+description = "Render beautiful images and send them to an e-paper display over WiFi"
+requires-python = ">=3.10"
+dependencies = [
+    "pillow>=10.0",
+    "requests>=2.28",
+]
+
+[project.scripts]
+desk-paper = "src.render:main"
